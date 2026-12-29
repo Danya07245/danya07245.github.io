@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.danya07245.twa",
+    "sha256_cert_fingerprints": ["E5:9E:8F:67:1F:73:4D:92:53:6F:F7:94:AD:0F:CE:15:B0:E2:0B:05:65:AF:F9:5A:9B:ED:D1:2D:21:4B:32:AF"]
+  }
+}]
